@@ -34,7 +34,7 @@ Index
 | 3D and shader libraries to try | `immersion/library-shortlist.md` |
 | Palette recipes by subject (60/30/10, named colours, real hexes, accent-swap family, warm/cool temperature rule), and how he presents a palette: name plus hex chip, one finished surface, one mood word | `type-color/palette-recipes.md` |
 | Four gradient recipes by aesthetic (Japanese Swiss, space age, neo-Swiss, ethereal) with sampled stops, grain and the three conditions | `type-color/gradient-recipes-4.md` |
-| Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, and the paper | `type-color/print-simulation.md` |
+| Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, the paper, and the faked film double exposure (threshold, then Screen) | `type-color/print-simulation.md` |
 | Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
 | Neo Swiss and other graphic styles, six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients, twenty archival graphic directions to draw from, and the one-asset-five-worlds comparison | `type-color/graphic-styles.md` |
@@ -52,14 +52,14 @@ Index
 | Landing page laid out as a printed poster (nine-band skeleton, type ratio, badge, meta strips) | `sections/poster-page-anatomy.md` |
 | Brutalist layered poster: six layers in build order, duotone grade, stop rule, plus the stacked title block and the type-weight ladder | `sections/brutalist-layered-poster.md` |
 | Halftone poem poster: a photo dissolving into paper, one giant serif word behind the subject, poem and credit, the variant set as "taste is learnable" | `sections/halftone-poem-poster.md` |
-| Sports poster system: five moves (strong angle, background motion blur, one grade, micrographics, giant numeral) with the micrographics inventory | `sections/sports-poster-system-5.md` |
-| Escape generic AI-looking output, including the artefact swap (a receipt instead of a gradient card, a glass object instead of an icon) and the twenty-move repair order | `craft/anti-slop.md` |
+| Sports poster system: five moves (strong angle, background motion blur, one grade, micrographics, giant numeral), the micrographics inventory, and a measured read of the test-report overlay card | `sections/sports-poster-system-5.md` |
+| Escape generic AI-looking output: the artefact swap (a receipt instead of a gradient card, a glass object instead of an icon), the twenty-move repair order, the verification card cleaned, and animated state changes | `craft/anti-slop.md` |
 | 20 design tips as a checklist with the CSS for each (alignment, weight, grays, spacing, sentence case, button labels) | `craft/twenty-design-tips.md` |
 | Fix a generated page: the five-tool unslop pipeline, its order, and the catalogue-plate look | `craft/unslop-pipeline-5-tools.md` |
 | A serialized series: locked frame, one variable, counter, framed browser window | `sections/serialized-series-unit.md` |
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Ten UI component libraries for killing AI slop, each checked on its own site, with the copy-paste versus dependency rule | `immersion/ui-library-list-10.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
-| The queue: 57 unseen reels in two tiers (14 design-era codes to study, 43 vlog-era codes ruled out with evidence), the scan recipe that finds them all, and triage notes | `sources/unseen-queue.md` |
+| The queue, now closed: every unstudied code in the grid (57) accounted for as non-design with evidence, the scan recipe that finds them all, and how to use it going forward (watch for new posts) | `sources/unseen-queue.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |

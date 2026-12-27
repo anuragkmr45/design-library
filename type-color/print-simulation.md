@@ -60,3 +60,28 @@ Finished card, as read from the frames: white field; mono couplet top-left ("sof
 - Is exactly one edge soft?
 - Does the micro type hold real specifics (date, venue, printer, stock)?
 - At 200px wide, does the screen still read, or has it turned into noise?
+
+## The threshold double exposure (reel Dha55eHRoLS)
+
+Source: reel `Dha55eHRoLS`, 22s, posted 26 Dec 2026, studied 2026-12-28. Action column as rendered: 10.1K likes, 82 comments, 503 reposts, 2,004 shares. Caption, which states the method in full: "Double exposures used to happen by accident. If you forgot to wind your film, the next photo landed right on top of the last one. To fake it you need part of the picture to be fully black. That's what threshold is for, every pixel turns black or white and her hair becomes one solid shape. Then the second photo goes on top in Screen [mode]."
+
+The steps, as they appear on screen:
+
+1. **1/5, "background and".** An anime portrait on a plain white field, with a Photoshop menu open over it: `Invert`, `Posterize…`, `Threshold…`, `Gradient Map…`, `Solid Color…`. The cursor is on Posterize, and the caption says threshold, so treat threshold as the step that matters.
+2. **2/5, "her hair blends".** The portrait after the threshold: every pixel is now pure black or pure white. The hair is one solid black shape with the strands reduced to a few hard scribbles. This is the whole trick. A photograph with midtones has nothing for the second image to pass through; a two-tone image has a black mask.
+3. **4/5, "looks photocopied".** The finished poster: a masthead `birds on a wire / MUXMUX` in a distorted black display face over the figure's head, with teal light streaks running through the hair. The light passes through the black silhouette and stops at the white, which is what makes it read as a double exposure instead of as a collage.
+4. **The closing wall.** Three posters in the same treatment: `caw` (a white bird on black with lightning-like filaments), `purr` (an orange cat with the same filament texture), `hum` (a white poster with a manga figure in magenta). Each is a thresholded subject plus one texture in Screen.
+
+**The three rules.**
+
+- **Threshold first, texture second.** The mask has to be pure black and white before the second layer goes on, or the blend muddies.
+- **Screen is the blend, not Multiply.** Screen passes the light of the top layer and leaves black transparent, which is exactly what a black silhouette needs. Multiply would darken the whites and destroy the mask.
+- **The texture should be light on black.** Filaments, streaks, sparks, a night sky, a light trail. A midtone photograph as the top layer gives a grey mush.
+
+**Web build routes (Builder extension, untested by us).**
+
+1. **SVG is the honest route.** `feComponentTransfer` with `feFuncR/G/B type="discrete" tableValues="0 1"` gives a true threshold, which CSS filters cannot. Wrap the photograph in an `<svg>` with a `<filter>` and reference it from CSS.
+2. **CSS approximation.** `filter: grayscale(1) contrast(6) brightness(1.1)` pushes most pixels to the ends but leaves a grey band, so it is fine for a decorative band and not for a true mask. Pair with `mix-blend-mode: screen` on the overlay.
+3. **Canvas or shader.** For motion, threshold in a shader (`step(0.5, luminance)`) and composite the second texture with `blendMode(SCREEN)` in canvas, so the texture can move under the mask. This is the version that would make a luxury hero move rather than sit still.
+
+**Where it belongs.** It is a print artefact, so use it where the page is already claiming print: a campaign poster section, a lookbook spread, a title card. On a product page it reads as a poster stuck onto a shop, which is the wrong claim.

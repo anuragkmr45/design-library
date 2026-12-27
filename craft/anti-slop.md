@@ -97,3 +97,58 @@ Four of these are the ones people skip and the ones that show: **17 (align by ey
 **How to use it.** Run the list top to bottom on a generated page and stop at the first move that changes something. Deleting (1 to 4) is nearly always the largest gain and is free. The last five are polish that a reviewer notices only when it is missing.
 
 **Where it stops.** Every move here is a fix to an existing screen, so the result is a clean generic page, not an authored one. For that step the artefact swap above, or a poster-grade section from `sections/`, does the work. A page that has been through all twenty and nothing else will pass inspection and still look like everyone else's.
+
+## Day 3: animate between states (reel DfXUrcwhPq_)
+
+Source: reel `DfXUrcwhPq_`, 28s, posted 5 Nov 2026, studied 2026-12-28. Action column as rendered: 1,558 likes, 12 comments, 4 reposts, 78 shares. The og meta said 696 likes and 5 comments, so it is stale by more than half. Caption: "Helping unslop the internet one teeny tiny step at a time". On-screen header: "Day 3 of Removing AI Slop".
+
+The whole reel is one control. A mock Instagram post sits on a dark panel: a dusk gradient sky over dark hills with one large glossy red heart in the middle, and the action row underneath. Then the double tap happens and three things change at once:
+
+- the heart in the action row goes from **outline to filled red**;
+- the count beside it ticks **128 to 129**;
+- at about 15s a **ring burst** is visible around the heart, mid-transition, before it settles.
+
+His own captions while it plays are the specification: "Animate between states", "double tap", "optimistic", "feels snappy", "feels playful". That is the whole idea, and it is the one most generated interfaces miss. A generated page swaps the icon and nothing else: the state changes, nothing moves, and the gesture feels like a database write. The fix is to animate the *transition* and to fold the consequence into it.
+
+**The moves, in build terms (Builder extension, untested by us).**
+
+1. **One element, two states, an animated path between them.** Scale the icon to about 1.25 and back over 240 to 320ms on a spring, while the fill swaps at the peak rather than at the start. The swap hides inside the motion, which is why it reads as playful rather than as a flicker.
+2. **The burst ring is a separate element.** A ring at the same centre, scaling 0.6 to 1.4 while opacity runs 0.6 to 0, same duration as the pop, no blur. It is what makes the tap feel acknowledged.
+3. **The number is part of the gesture.** The count increments with a short vertical roll, 120 to 160ms, starting on the same frame as the pop. If the number snaps while the icon springs, the two read as unrelated.
+4. **Respect `prefers-reduced-motion`**: keep the fill swap and the count, drop the pop and the ring. The information still lands.
+
+**Where it earns its place on a luxury site.** On exactly one or two controls: save, add to a list, add to cart, favourite. Everywhere else, still is better. The tone words matter more than the numbers: "snappy" rules out a long ease, and "playful" rules out a linear scale. A 400ms ease-in-out pop on a quiet page reads as a toy.
+
+**Where it stops.** This is feedback, not design. A page of animated toggles is still a generic page with motion. It is the last 2 percent, and only after the layout and type are already worth looking at.
+
+## Day 2: the verification card, cleaned (reel DfUe1XXx6Jw)
+
+Source: reel `DfUe1XXx6Jw`, 26s, posted 4 Nov 2026, studied 2026-12-28. Action column as rendered: 15.2K likes, 741 comments, 207 reposts, 4,476 shares. og said 11K likes and 713 comments. Caption: "Would it be worthwhile to release an unslop skill for this?!" On-screen header: "Day 2 of Removing AI Slop".
+
+This is the artefact swap applied to a form, and it is the cleanest example of the genre in the library because the before and after are the same screen.
+
+**Before** (the template every generated app produces): a purple gradient card, a blue padlock emoji above the title, "Verify Your Phone Number", a sentence of grey body copy, six code boxes with purple borders, a full-width purple "Verify Code" button, a green "Phone verified successfully!" chip with a white check, "Didn't receive the code? Resend" and "Code expires in 03:53" in tiny purple.
+
+**After** (captured at 23s, zoomed 2x to read it): a warm off-white card at a large radius, no icon and no emoji, the title just "Enter the code" in a tight grotesque at roughly twice the body size, one grey subline "Sent to +1 (415) 555-0132", six **white filled tiles** with a soft shadow and no borders holding bold digits, and nothing else. No button, no timer, no success chip, no resend link on screen. The only ornament is two iridescent chrome rings, one top right and one bottom left, bleeding off the card edges and softly out of focus.
+
+His captions name the three moves: "Let's clean up", "the borders", "Animate the typing".
+
+**What was deleted, and why each one was safe to delete.**
+
+| Deleted | Why it was there | What replaces it |
+|---|---|---|
+| The padlock emoji | The template had one | The title says what the screen does |
+| The purple gradient | Fills an empty card | A paper-coloured field, one hue for the whole surface |
+| Borders on the six boxes | Shows where the boxes are | Filled tiles read as boxes without an outline |
+| The "Verify Code" button | The template's flow needs a submit | Submitting on the sixth digit, so the button has no job |
+| The green success chip | Reassurance | The screen changes when it succeeds |
+| The expiry timer | Urgency | Nothing. If the code expires, the screen says so when it matters |
+| The resend link | Necessary, but not yet | Appears after a wait, not on arrival |
+
+**The three transfers worth keeping.**
+
+1. **Borders are the first thing to lose.** Filled tiles with a soft shadow hold a grid as well as outlined boxes do, and they read as objects rather than as form fields.
+2. **If the last keystroke completes the task, delete the button.** This is the difference between a form that feels considered and one that feels generated. Add the button back only when the input is ambiguous.
+3. **One ornament, and make it a material.** The iridescent rings are the only decorative element on the card. They are placed off-centre and bleed off the edges, so they read as something the card was cut from rather than as an illustration stuck on it. `type-color/surface-and-texture-backgrounds.md` has the build routes for that chrome.
+
+**Where it stops.** Removing the resend link and the timer is a real usability trade on a phone screen for a real product. His version is a portfolio piece and does not have to survive a support queue. For anything shipped, keep the resend path, and let it appear on a delay rather than on arrival.

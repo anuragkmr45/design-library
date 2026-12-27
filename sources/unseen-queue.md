@@ -1,81 +1,77 @@
 # Unseen reels: the queue
 
-Snapshot taken 2026-12-27 (session 28). The profile header read 154 posts and a full grid scan returned all 154 codes in grid order. **57 codes are not yet studied.** They are split into two tiers because the account changed what it was: the design teaching reels are recent, and everything before roughly September 2026 is founder vlog and tech commentary with no design in it.
+Snapshot taken 2026-12-28 (session 29). The profile header read 156 posts and a full grid scan returned all 156 codes in grid order. **53 are unstudied, and none of them is a design reel.**
 
-Work **Tier A** first. Tier B is listed so the backlog stays visible and so no later session reopens it by accident.
+That is the finding of sessions 28 and 29, and it closes the backlog. Every unstudied code has been looked at by caption: the 43 in the vlog band (grid positions 105 and deeper, dates April 2025 to September 2026) are founder vlogs, build-in-public diaries, tech commentary and reverse-engineering builds, and the 10 still listed above position 105 are reverse-engineering builds, tech commentary, or not his posts at all. The design teaching only runs from late October 2026 to now, and every design post in that window has been studied.
 
-## Tier A: the design-era band (grid positions 79 to 104, 14 codes)
+**What this file is for now.** Not a work queue. A record, so a later session can see that the grid was covered and does not reopen a vlog by accident. The daily job is the scan: run it, diff against the codes in this repo, and study anything new at the front of the grid. Two posts arrived on 26 Dec and both were studied in session 29 (`Dha6Ap7RIOU`, `Dha55eHRoLS`).
 
-These are the reels worth the time. Format is not yet known for most of them; the first job of the next session is a caption triage of this tier, to split the single-format reels (one device demonstrated in one post) from the list-and-teach family (twenty tips in twenty seconds). Single-format reels come first, because the list-and-teach family mostly repeats what `craft/anti-slop.md`, `craft/twenty-design-tips.md` and `craft/twenty-ways-to-unslop.md` already hold.
+## The vlog band: 43 codes, ruled out
 
-| # | Grid position | Code |
-|---|---|---|
-| 1 | 81 | `DfXUrcwhPq_` |
-| 2 | 84 | `DfUe1XXx6Jw` |
-| 3 | 85 | `DfUd3XRxaDQ` |
-| 4 | 88 | `DfRVA6EMKJe` |
-| 5 | 89 | `DfNbFS7Rbg1` |
-| 6 | 90 | `DfIbUV_xtqs` |
-| 7 | 91 | `De-x49IRhtl` |
-| 8 | 92 | `De-F6JnSVEG` |
-| 9 | 93 | `De7G71Kx8a8` |
-| 10 | 94 | `Dew1xuqx0rX` |
-| 11 | 95 | `DerlD7DxnCW` |
-| 12 | 96 | `DeqQs8ztMKE` |
-| 13 | 97 | `Demh9pux3vf` |
-| 14 | 99 | `DdwaLHUxUAD` |
-
-## Tier B: the vlog era (grid positions 105 to 153, 43 codes)
-
-Ruled out as not design. Fifteen of these were opened and their captions read on 2026-12-27, spanning grid positions 105 to 153 and dates from April 2025 to September 2026. Every one was founder vlog, build-in-public diary, tech commentary or a repost of someone else's comedy: a coworking life hack, a cafe day, a co-founder hard launch, a salary breakdown, a list of which AI model to use for what, a haircut bet, a LeetCode take, a Gleam product launch, a cold plunge. None demonstrated a design technique and none belongs in the library. Two in the band are not his posts at all (`DJEaMO5Rked`, a `leonsilicon` comedy reel; `DfRVA6EMKJe` is in Tier A and is an `armcodes_` collaboration).
-
-Treat the whole band as vlog unless a specific code proves otherwise. If a later session wants one of these, open it on purpose and write down why.
+Fifteen of these were opened and their captions read on 2026-12-27 (positions 105 to 153, dates April 2025 to September 2026). Every one was founder vlog, build-in-public diary, tech commentary or someone else's comedy: a coworking life hack, a cafe day, a co-founder hard launch, a salary breakdown, a list of which AI model to use for what, a haircut bet, a LeetCode take, a Gleam product launch, a cold plunge, a generational-wealth take. None demonstrated a design technique. Treat the whole band as vlog unless a specific code proves otherwise.
 
 | # | Grid position | Code |
 |---|---|---|
-| 1 | 105 | `DdIbCbStIeq` |
-| 2 | 106 | `DdFWJ4yRJco` |
-| 3 | 107 | `Dc4YubNRroO` |
-| 4 | 108 | `DczxfpJNYrA` |
-| 5 | 109 | `DZv3mkCRlTU` |
-| 6 | 110 | `DZgy7niNCoo` |
-| 7 | 111 | `DZX8eGuFbK4` |
-| 8 | 113 | `DYXcB3aOeFO` |
-| 9 | 118 | `DMn6mIuS-BR` |
-| 10 | 119 | `DMgK1yUSmuq` |
-| 11 | 120 | `DMMnki-sGBv` |
-| 12 | 121 | `DMHItJwtAkU` |
-| 13 | 122 | `DLyepzUs_bj` |
-| 14 | 123 | `DLY3HBviEny` |
-| 15 | 124 | `DLLjc-LCUUw` |
-| 16 | 125 | `DK-NTW-i_Ka` |
-| 17 | 126 | `DKzat4diqPB` |
-| 18 | 127 | `DKpMxX8iAkn` |
-| 19 | 128 | `DKiz-hexY6B` |
-| 20 | 129 | `DKev1vezHYW` |
-| 21 | 130 | `DKcR1Qjx85a` |
-| 22 | 131 | `DKWZrlHzNsd` |
-| 23 | 132 | `DKPBpp-xJ4V` |
-| 24 | 133 | `DKNPVsPBFas` |
-| 25 | 134 | `DKFAixhBEC8` |
-| 26 | 135 | `DJ36NIhBhCs` |
-| 27 | 136 | `DJy2PHrB0cZ` |
-| 28 | 138 | `DJoe6TgyW1H` |
-| 29 | 139 | `DJb8P_qBoCF` |
-| 30 | 140 | `DJUcdJkBADq` |
-| 31 | 141 | `DJLPQdLJzhq` |
-| 32 | 142 | `DJJgKjORCTo` |
-| 33 | 143 | `DJEaMO5Rked` |
-| 34 | 144 | `DI_88U7BJZu` |
-| 35 | 145 | `DI9CWtspwyj` |
-| 36 | 146 | `DI5JNYDJq2R` |
-| 37 | 147 | `DIxNovGzUut` |
-| 38 | 148 | `DIpzkwwhpa-` |
-| 39 | 149 | `DIkC1n8Bhv3` |
-| 40 | 150 | `DIhXJMqyTaT` |
-| 41 | 151 | `DIe1r-sy6SG` |
-| 42 | 152 | `DIcNmKIBfot` |
-| 43 | 153 | `DIZxqNhywwf` |
+| 1 | 107 | `DdIbCbStIeq` |
+| 2 | 108 | `DdFWJ4yRJco` |
+| 3 | 109 | `Dc4YubNRroO` |
+| 4 | 110 | `DczxfpJNYrA` |
+| 5 | 111 | `DZv3mkCRlTU` |
+| 6 | 112 | `DZgy7niNCoo` |
+| 7 | 113 | `DZX8eGuFbK4` |
+| 8 | 115 | `DYXcB3aOeFO` |
+| 9 | 120 | `DMn6mIuS-BR` |
+| 10 | 121 | `DMgK1yUSmuq` |
+| 11 | 122 | `DMMnki-sGBv` |
+| 12 | 123 | `DMHItJwtAkU` |
+| 13 | 124 | `DLyepzUs_bj` |
+| 14 | 125 | `DLY3HBviEny` |
+| 15 | 126 | `DLLjc-LCUUw` |
+| 16 | 127 | `DK-NTW-i_Ka` |
+| 17 | 128 | `DKzat4diqPB` |
+| 18 | 129 | `DKpMxX8iAkn` |
+| 19 | 130 | `DKiz-hexY6B` |
+| 20 | 131 | `DKev1vezHYW` |
+| 21 | 132 | `DKcR1Qjx85a` |
+| 22 | 133 | `DKWZrlHzNsd` |
+| 23 | 134 | `DKPBpp-xJ4V` |
+| 24 | 135 | `DKNPVsPBFas` |
+| 25 | 136 | `DKFAixhBEC8` |
+| 26 | 137 | `DJ36NIhBhCs` |
+| 27 | 138 | `DJy2PHrB0cZ` |
+| 28 | 140 | `DJoe6TgyW1H` |
+| 29 | 141 | `DJb8P_qBoCF` |
+| 30 | 142 | `DJUcdJkBADq` |
+| 31 | 143 | `DJLPQdLJzhq` |
+| 32 | 144 | `DJJgKjORCTo` |
+| 33 | 145 | `DJEaMO5Rked` |
+| 34 | 146 | `DI_88U7BJZu` |
+| 35 | 147 | `DI9CWtspwyj` |
+| 36 | 148 | `DI5JNYDJq2R` |
+| 37 | 149 | `DIxNovGzUut` |
+| 38 | 150 | `DIpzkwwhpa-` |
+| 39 | 151 | `DIkC1n8Bhv3` |
+| 40 | 152 | `DIhXJMqyTaT` |
+| 41 | 153 | `DIe1r-sy6SG` |
+| 42 | 154 | `DIcNmKIBfot` |
+| 43 | 155 | `DIZxqNhywwf` |
+
+## Above position 105 and still unstudied: 10 codes
+
+All ten were opened and their captions read on 2026-12-28. None is design: six are reverse-engineering builds (a Samsung screen, a Candy Crush board, a Crossy Road board, a Tinder profile, a short-form video app), two are tech commentary (what 2027 will look like, Microsoft news, tech jobs), one is a commentary reel on genetic engineering, and one is a hacking reel about a CCTV feed. `DfRVA6EMKJe` (position 88) is a collaboration credited to `armcodes_` and is not his post at all.
+
+| # | Grid position | Code |
+|---|---|---|
+| 1 | 91 | `DfNbFS7Rbg1` |
+| 2 | 92 | `DfIbUV_xtqs` |
+| 3 | 93 | `De-x49IRhtl` |
+| 4 | 94 | `De-F6JnSVEG` |
+| 5 | 95 | `De7G71Kx8a8` |
+| 6 | 96 | `Dew1xuqx0rX` |
+| 7 | 97 | `DerlD7DxnCW` |
+| 8 | 98 | `DeqQs8ztMKE` |
+| 9 | 99 | `Demh9pux3vf` |
+| 10 | 101 | `DdwaLHUxUAD` |
 
 ## How the scan works
 
@@ -88,9 +84,6 @@ Two traps found on 2026-12-26, both worth knowing before writing the next scan:
 
 To mark progress: write the studied code into its library file, then regenerate this list by diffing a fresh scan against every code in the repo. Do not delete rows without studying them; the point of the file is that the backlog is visible.
 
-## Triage notes on individual codes
+## Studied, for the record
 
-- `DfXUrcwhPq_` (position 81, 28s, 696 likes, 5 comments). Short and lightly engaged; unopened.
-- `DfUe1XXx6Jw` (position 84, 26s, 11K likes, 711 comments). Caption asks whether to release an unslop skill. Likely another list-and-teach episode; content probably belongs in `craft/anti-slop.md`.
-- `DfUd3XRxaDQ` (position 85, 72s, 27K likes). Tagged `#reverseengineering`, caption "Hopefully IG doesnt take this down". Probably not design; unopened.
-- `DfRVA6EMKJe` (position 88, 20s, 53K likes). A collaboration credited to `armcodes_`; not his post, so it is not part of this study.
+Session 29 closed the last four: `DfXUrcwhPq_` and `DfUe1XXx6Jw` (both 4-5 Nov, appended to `craft/anti-slop.md`) and `Dha6Ap7RIOU` and `Dha55eHRoLS` (both 26 Dec, appended to `sections/sports-poster-system-5.md` and `type-color/print-simulation.md`).

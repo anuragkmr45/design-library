@@ -56,3 +56,31 @@ The rule that keeps it from turning into noise: all of it lives in the margins, 
 - Is the photo graded to one hue, with the type kept out of that grade?
 - Does the micro layer stay in the margins, in one colour and one weight, clear of the face and the numeral?
 - Can a viewer read the event, the place and the date, or is everything decoration?
+
+## The test-report overlay (micrographics), reel Dha6Ap7RIOU
+
+This extends the micrographics inventory above (from `DgqLQuhxpeJ`) with a measured read of one finished card, label by label.
+
+Source: reel `Dha6Ap7RIOU`, 24s, posted 26 Dec 2026, studied 2026-12-28. Action column as rendered: 6,712 likes, 547 comments, 117 reposts, 1,958 shares. Caption, which describes the whole idea: "The tiny text on this is laid out like a test report for the player. You take the small labels you'd see on tools or military gear (a barcode, coordinates, a warning box) and put them on a blurry sports photo."
+
+The build runs as numbered steps on screen (1/5 "a whole poster", 4/6 "tiny labels", then "which is basically", "to give it") and finishes on a wall of five cards using the same system in five colour worlds: a diver on blue, a swimmer on orange, a cyclist on olive, a runner on dark navy, the rugby player on green. One photo, one numeral, one data layer, five palettes.
+
+**The finished card, read at 2x.** A 4:5 portrait card: a rugby action photograph, heavily motion-blurred, on dark green grass, low contrast and slightly desaturated. A huge white numeral `14` sits top left and **bleeds off the card edge**. The rest is small type, in four groups, all inside thin corner brackets:
+
+- **Top right, the test block.** `FIELD TEST`, three thin hatched bars, `TOUCHLINE RUN, 60 m`, `TIME 9.15 s`, `MEAN 6.5 m/s`. Beside it a `CONDITIONS` sub-panel with four tiny pictograms and `4°C 4 m/s 2 mm SOFT`.
+- **Bottom left, the identity block.** `PLAYER ID`, `WG-14` in the largest size after the numeral, `RIGHT WING`, `1.85 m / 94 kg`, and a hatched diagonal block like a hazard stripe.
+- **Bottom centre, the record block.** A barcode with `WG-14-260120-CDF` underneath, and a bordered box: `BRONCO TEST: PASS / TIME 4:52. TARGET 5:00 / DATE 20.01.2026`.
+- **Bottom right, the place block.** A wireframe globe with `CARDIFF 51.48° N 3.18° W`, again in corner brackets.
+
+**The rules that make it read as a record rather than as decoration.**
+
+1. **Every label carries a value and a unit.** `TIME 9.15 s`, not "time". A label with no number is what makes this style look fake.
+2. **The data sits in the outer thirds.** Bottom quarter and top-right corner. The centre and the upper left stay clear for the subject and the numeral, which is why the card still reads at thumbnail size.
+3. **Two objects, not many.** One barcode and one wireframe globe. They are what the eye recognises as "record" before it reads a single word.
+4. **Corner brackets do the grouping.** They replace rules, boxes and dividers, so the card stays flat and the photograph stays visible underneath.
+5. **Type is one family, all caps, two sizes plus the numeral.** Labels at roughly 1 to 1.5 percent of card width, values one step up, the numeral at about 30 percent. Everything white, the labels at partial opacity so they sit behind the values.
+6. **The numeral bleeds off the edge.** It is cropped by the card, which reads as a printed sheet cut from something larger. Centred, it would look like a scoreboard.
+
+**Where it transfers past sport.** The mechanism is that it makes a photograph look *documented*, and that works for anything with measurable properties: a watch (movement, case, water resistance, serial), a car, a leather bag, a piece of hardware. On a luxury page, run it at a fraction of the density of this card and let the measurements be true. A false specification is worse than no overlay, because someone will read it.
+
+**Where it stops.** Density is the whole risk. Five blocks is already the maximum; a sixth turns the card into a form. And the type has to be genuinely small: at 14px it stops being micrographics and becomes a caption.
