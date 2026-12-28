@@ -240,3 +240,8 @@ The user sent https://www.instagram.com/reel/DhAOY2ytk6H/ for the library. Sent 
 - **The backlog is closed.** `sources/unseen-queue.md` now records 53 codes that are all non-design, grouped by what they are (reverse-engineering builds, tech commentary, vlogs, other people's posts), with the evidence for each group. From here the daily session watches for new posts: the two that arrived on 26 Dec are both studied, so the next session's scan is the whole job unless something new lands.
 - README index: three rows updated (anti-slop, print-simulation, sports-poster-system-5) and the queue row rewritten.
 - Instagram budget: 17 reel pages opened for triage, 2 for frames, plus one profile scan, about 3-4s apart on config-h. No challenge.
+
+## 2026-12-28/29 session 30 (11 PM wake, work from 01:00 IST)
+
+- **Grid: 156 posts, unchanged.** Full scan, all 156 codes, none new since 26 Dec. Header: 156 posts, 141K followers (up from 138K), 1,090 following.
+- Nothing added. The backlog closed in session 29 and no design posts have landed since, so there is nothing to study. The next session's job is the same scan; if the grid stays still, the entry stays this short rather than the repo growing for its own sake.
