@@ -83,3 +83,35 @@ A fifth is named in the caption's tags (`#y2kdesign`) but was not on screen in t
 **Why the format is worth keeping.** It is the cheapest way to explore direction, and the cheapest way to brief a client: one asset, five finished treatments, one question ("which would you actually put on your wall?"). It also proves something about treatment that is easy to forget when building: the asset matters far less than the world you put it in. For our concepts, run the same exercise with the client's own hero photograph before committing to a direction, and present four or five, not one.
 
 The transferable rule inside each version: the treatment is a single decision (colour field, chrome, repetition), carried all the way, with the photograph never fighting it. Mixed treatments are what make a poster look assembled rather than designed.
+
+
+## The fragment drift: a photograph taken apart on purpose (reel Dhga5HXxxFT)
+
+Source: reel `Dhga5HXxxFT`, posted 28 Dec 2026, 18s. Engagement **as rendered: 4,227 likes / 7 comments / 33 reposts / 665 shares**; og:description said 3,260 likes / 2 comments, stale. Caption, which is the principle: "The big blocks barely move here, only the small pieces fly off. That's why you can still tell it's a building." He credits Easya. Tags: #fragmentedphotography #photofragments #architectureposter #dispersioneffect #figmadesign.
+
+### The method, in his steps (step counter 1/5 to 4/5 read at 2x)
+
+1. **Cut the subject out and give it a clean field.** He swaps a cluttered street behind a tower for a flat sky blue ("background so it's" [clean]). The field colour is the colour the fragments will later expose.
+2. **"Add a thin"**: slivers, not chunks. The pieces he takes off are thin vertical strips from the edges of the mass.
+3. **"each one a bit"**: each sliver is offset and rotated slightly more than the one before it, so the drift accelerates outward instead of looking evenly scattered.
+4. **"Repeat those steps"** across subjects. The reel ends on four finished posters in one system: FRAGMENT TOWER, RED BARN, STONE BRIDGE, WATER TOWER.
+
+The finished poster: masthead top left in a high-contrast serif with wide-tracked caps ("FRAGMENT TOWER / ARCHITECTURE / SERIES NO. 04"), two tiny microtext columns in the bottom corners (type, client, brief), subject right of centre, fragments drifting off the right edge.
+
+### Rules
+
+- **The mass stays; only the light bits move.** His caption is the whole craft note. Move the big blocks and the object stops being readable; the subject has to remain unmistakable at a glance, which is also what makes the effect feel deliberate rather than a glitch.
+- **One direction, accelerating.** All fragments travel the same way, and the further from the body, the further they have gone. Scatter in every direction reads as noise; one direction reads as wind.
+- **The cut edges show the background.** Fragments carry the same flat field behind them, so the gaps they leave look like sky, not holes.
+- **The system is the type, not the effect.** Four different subjects, one masthead position, one type scale, one microtext block. Only the name and the subject change. That is what makes it a series rather than four posters.
+
+### Web route (Builder extension)
+
+Two ways, no library needed:
+
+- **CSS slices.** Duplicate the image into 10 to 14 absolutely positioned slices using `clip-path: inset()`, keep the whole photograph underneath so nothing shows through, then translate and rotate each slice by a small amount proportional to its index. Stagger the transforms 10 to 20ms for the load animation.
+- **SVG mask.** One `<image>` plus a mask of polygon shards; animate each shard's `transform` separately. Better when the shards should have slightly irregular edges.
+
+For a scroll version, give each slice a different multiplier on the same scroll progress (0.6 to 1.4). The base stays fixed, the outer slices run, and the parallax does the dispersing without any timeline.
+
+**When to use it:** architecture, property, product and hardware pages, where the object has to stay recognisable while the page moves. Not portraits: a face is the first thing to break when features are sliced, and the effect turns ugly rather than premium.
