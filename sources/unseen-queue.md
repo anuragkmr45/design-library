@@ -1,10 +1,10 @@
 # Unseen reels: the queue
 
-Snapshot taken 2026-12-28 (session 29). The profile header read 156 posts and a full grid scan returned all 156 codes in grid order. **53 are unstudied, and none of them is a design reel.**
+Snapshot taken 2026-12-29 (session 31). The profile header read 158 posts and a full grid scan returned all 158 codes in grid order. **53 are unstudied, and none of them is a design reel.** The two new codes (posted 28 Dec: `Dhga_iNRW4_`, `Dhga5HXxxFT`) were studied in session 31 and are not in the queue.
 
 That is the finding of sessions 28 and 29, and it closes the backlog. Every unstudied code has been looked at by caption: the 43 in the vlog band (grid positions 105 and deeper, dates April 2025 to September 2026) are founder vlogs, build-in-public diaries, tech commentary and reverse-engineering builds, and the 10 still listed above position 105 are reverse-engineering builds, tech commentary, or not his posts at all. The design teaching only runs from late October 2026 to now, and every design post in that window has been studied.
 
-**What this file is for now.** Not a work queue. A record, so a later session can see that the grid was covered and does not reopen a vlog by accident. The daily job is the scan: run it, diff against the codes in this repo, and study anything new at the front of the grid. Two posts arrived on 26 Dec and both were studied in session 29 (`Dha6Ap7RIOU`, `Dha55eHRoLS`).
+**What this file is for now.** Not a work queue. A record, so a later session can see that the grid was covered and does not reopen a vlog by accident. The daily job is the scan: run it, diff against the codes in this repo, and study anything new at the front of the grid. Two posts arrived on 26 Dec and both were studied in session 29 (`Dha6Ap7RIOU`, `Dha55eHRoLS`). Two more arrived on 28 Dec and both were studied in session 31 (`Dhga_iNRW4_`, `Dhga5HXxxFT`).
 
 ## The vlog band: 43 codes, ruled out
 
