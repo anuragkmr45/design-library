@@ -80,3 +80,66 @@ Items 2, 6, 7 and 17 overlap the press, exit and icon rules in `motion/ui-motion
 - Every one of these must survive `prefers-reduced-motion`: keep the state change, drop the motion.
 - If the transition takes longer than the action it confirms, it is too slow. A save is 200ms, not 600ms.
 - Transform and opacity only. A transition that animates layout is a jank generator.
+
+
+## The ten-item version, with the demos (reel Dhga_iNRW4_)
+
+Source: reel `Dhga_iNRW4_`, posted 28 Dec 2026, 43s, title card "10 High Craft Transitions AI Won't Do Unless You Ask (in under 45 seconds)". Caption: "Hopefully this was helpful!" He credits @theecommguy, @joshpuckett, Marijana Pavlinić, Jakub Antalik and Emil Kowalski. Tags: #transitiondesign #microanimations #motiondetails #interactiveui #craftedui. Engagement **as rendered: 2,188 likes / 9 comments / 32 reposts / 1,114 shares**. The page's og:description said 1,770 likes / 7 comments; the rendered column is what is logged, as always.
+
+This is a shorter, demo-heavy second pass over the same territory as the 20 above. Four of the ten are already covered here (icon swap, counter, edge glow, checkbox). The value is the six that are not, and the demos, which show the motion rather than only naming it.
+
+### His ten names (read off the list card at 39s)
+
+1. Edge glow
+2. Arc path
+3. Squash and stretch
+4. Text morph
+5. Stagger
+6. Genie effect
+7. Icon swap
+8. Counter
+9. Input to search bar
+10. Ring to checkbox
+
+Items 7 to 10 were only legible in the final list frame; earlier in the reel the right-hand column was still blank, so the list builds as he talks.
+
+### What the demos showed
+
+Read at 2x across the 43s. Eight demos were identifiable; the reel runs about one every four seconds, so some share a frame. Three captions name their item outright, and those are marked.
+
+- A dark phone-shaped loading card with an orange glow tracing the **device silhouette** (not a rounded-rect border), a percentage ring at 31%, and two completed steps underneath ("warming things up", "Aligning your social graph"). Caption: "just like Siri". This is the edge glow, and its point is that the glow has a job: it tracks progress.
+- A beige textured card holding a switch that is mid-travel. Caption: **"Squash and stretch"**.
+- A "Sign in" pill on a blue speckled field, with a pointer. Caption: "just slide over".
+- A two-page notebook spreading apart. Caption: "and get sucked".
+- Four white circular icon buttons orbiting a red X in a 2x2 arrangement. Caption: "one after another".
+- A dark green card with a white X. Caption: **"Icon swap"**.
+- A "Daily reading goal / 20 minutes" card with a slider under it. Caption: "as they move".
+- A blue disc on a pale speckled card, then the same disc holding a white tick. Captions: **"Ring to checkbox"**, then "its own checkmark".
+
+### Where each of the ten lands
+
+| # | Item | In this library already | What is new here |
+| --- | --- | --- | --- |
+| 1 | Edge glow | Organic shimmer, #15 above | The glow follows the silhouette of the object, and it is tied to a progress value instead of looping for decoration |
+| 2 | Arc path | no | An element travels a curve, not a straight line, when it changes role |
+| 3 | Squash and stretch | no | Volume-preserving scale on the axis of travel; this is what gives a control mass |
+| 4 | Text morph | Text state swaps, #3 above | The label's own box changes shape instead of cross-fading |
+| 5 | Stagger | Text reveal, #13 above | Order by distance from the trigger, not by DOM order |
+| 6 | Genie effect | no | The element is visibly sucked into its destination, with a trapezoid mask |
+| 7 | Icon swap | #6 above | Repeated unchanged: no cross-rotation |
+| 8 | Counter | Number pop-in, #2 above | Bound to a slider's position rather than to a load |
+| 9 | Input to search bar | no | A field widens into a search bar and the icon slides to the leading edge |
+| 10 | Ring to checkbox | Checkbox, #20 above | One continuous stroke unwinding from a full ring into the tick |
+
+### The six new mechanics (Builder extension)
+
+- **Arc path.** Two ways, both cheap: split the two axes so x is linear and y is eased (a parabola appears for free), or animate `offset-path` along a short SVG arc with `offset-distance`. Use it when a control changes role, a pill becoming a field or a button becoming a bar. 260 to 400ms, and do not put a bounce on the path itself; the curve is the interest.
+- **Squash and stretch.** Compress on the axis of travel before the move and stretch along it during: scale 0.92/1.06 at the start, 1.06/0.94 mid, 1 at rest, 180 to 240ms. Keep volume constant, so `scaleX * scaleY` stays near 1. This is the whole difference between a switch that looks like a graphic sliding and one that looks like it has weight. Reduce-motion fallback: a plain 120ms translate.
+- **Text morph.** Animate the label's own box (a `max-width`, or a clip on the container) rather than fading one string out and another in, and keep the baseline fixed. 200 to 260ms. Where the string length changes a lot, morph the box and cross-fade only the words that differ.
+- **Genie effect.** Mask the source with a trapezoid that narrows toward the destination while the content scales down inside it, 320 to 420ms, and pop the destination 1.0 to 1.08 on arrival. Use for a close or minimise where the thing should visibly go somewhere rather than just vanish. This is the one on the list that costs real work; the honest CSS route is `clip-path: polygon()` with four animated points.
+- **Input to search bar.** A field widens into a search bar while the magnifier slides from inside the field to the leading edge; 240 to 320ms. Shrink the placeholder rather than fading it, so the field never looks empty mid-morph.
+- **Ring to checkbox.** The progress ring's stroke unwinds from a full circle into the tick's path in one continuous stroke, 260 to 320ms, and the disc fills on the same beat. Use at the end of any multi-step form: the user already watched the ring, so the tick is the same object changing job instead of a new element arriving.
+
+### What to take
+
+The list is a menu, but the transferable rule is in the demos, not the names: every one of them is a **single element changing job in place**. The pill becomes a field, the ring becomes a tick, the disc becomes a check, the page becomes a suck. That is why they read as craft and a cross-fade of two elements reads as a slideshow. When a state changes in one of our concepts, ask what the same object would look like doing the new job, and animate that.
