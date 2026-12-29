@@ -26,7 +26,7 @@ Index
 | Dark mode as an elevation ladder, not a flip: Apple's surface values, contrast pairs, warm variant | `interaction/dark-mode-elevation.md` |
 | Animation principles for UI | `motion/animation-principles-ui.md` |
 | 20 UI motion recipes with exact numbers (press scale, stagger, exits, masks, rubber band) | `motion/ui-motion-recipes-20.md` |
-| 20 high-craft transitions with the detail that sells each (staggered digits, local confetti, blur-cleared check) | `motion/high-craft-transitions-20.md` |
+| 20 high-craft transitions with the detail that sells each (staggered digits, local confetti, blur-cleared check), plus a second ten-item pass with demos: arc path, squash and stretch, genie effect, ring to checkbox | `motion/high-craft-transitions-20.md` |
 | Video-editor promo techniques for web motion (dark UI worlds, element assembly, floating stat chips) | `motion/motion-promo-edit.md` |
 | 30+ UX laws with layout moves | `psychology/ux-laws-catalog.md` |
 | Persuasion, proof, pricing framing | `psychology/persuasion-and-proof.md` |
@@ -37,7 +37,7 @@ Index
 | Print simulation: the halftone step that makes a photo look printed, overprint with a second ink, hard edge versus sprayed grain, the paper, and the faked film double exposure (threshold, then Screen) | `type-color/print-simulation.md` |
 | Gradient maps: two poster looks from one engine (grainy gradient from one shape, ethereal glow from an inverted photo), with sampled ramps and the web build | `type-color/gradient-map-posters.md` |
 | Concept formula: object + metaphor headline + accent source | `sections/concept-formula.md` |
-| Neo Swiss and other graphic styles, six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients, twenty archival graphic directions to draw from, and the one-asset-five-worlds comparison | `type-color/graphic-styles.md` |
+| Neo Swiss and other graphic styles, six niche aesthetic names decoded (cybersigilism, webcore, Heisei retro, Neo-Y2K, tech spec, ethereal) with their ingredients, twenty archival graphic directions to draw from, the one-asset-five-worlds comparison, and the fragment drift (a photograph taken apart in thin slivers while the mass stays put) | `type-color/graphic-styles.md` |
 | 22 surface treatments that stop a page reading flat (felt, fluted glass, thermal gradients, blueprint grids, halftone, dithered, contour lines, ASCII ...) with a build note and which suit luxury work | `type-color/surface-and-texture-backgrounds.md` |
 | Neo Swiss photo poster: plain photo to poster build order, grade, vertical CJK type | `sections/neo-swiss-photo-poster.md` |
 | Footer as a destination: shared anatomy plus 16 treatments in two sets (line and wash, long exposure, mega footer, accent color, pen and ink, blue hour, engraving, film grain; sky swap, high key, speed lines, golden hour, duotone, oil paint, starfield, hatching) | `sections/footer-design-8.md` |
@@ -60,6 +60,6 @@ Index
 | The animation stack: Lenis, GSAP, Vanta.js, ReactBits, with licences and a build order | `immersion/animation-library-stack.md` |
 | Ten UI component libraries for killing AI slop, each checked on its own site, with the copy-paste versus dependency rule | `immersion/ui-library-list-10.md` |
 | Account study: setupsai, the daily numbered web-toy series (evidence table) | `sources/setupsai.md` |
-| The queue, now closed: every unstudied code in the grid (57) accounted for as non-design with evidence, the scan recipe that finds them all, and how to use it going forward (watch for new posts) | `sources/unseen-queue.md` |
+| The queue, now closed: every unstudied code in the grid (53) accounted for as non-design with evidence, the scan recipe that finds them all, and how to use it going forward (watch for new posts) | `sources/unseen-queue.md` |
 | Run before every build and every capture | `craft/prebuild-checklist.md` |
 | What was studied, what is queued | `sources/LOG.md` |
